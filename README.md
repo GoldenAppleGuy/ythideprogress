@@ -68,6 +68,11 @@ Coming back from picture in picture while the video plays, YouTube shows the tim
 
 Needs [Theos](https://theos.dev). `./build.sh` builds all three packages into `packages/`, plus `YTHideProgress.dylib` for sideloading. roothide needs roothide's Theos fork in `~/theos-roothide` (or `$THEOS_ROOTHIDE`). A single rootless package: `make package`.
 
+## Credits
+
+- [YTVideoOverlay](https://github.com/PoomSmart/YTVideoOverlay) by PoomSmart, which provides the player button.
+- [Theos](https://theos.dev) and [roothide's Theos](https://github.com/roothide/theos).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
